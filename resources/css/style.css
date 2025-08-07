@@ -1,0 +1,57 @@
+/* General page styles */
+body {
+  background-color: black;
+  color: white;
+  font-family: Verdana, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main heading */
+h1 {
+  font-size: 50px;
+  font-weight: normal;
+  color: white;
+  margin: 40px 20px 20px;
+}
+
+/* CTA links */
+.cta {
+  color: aquamarine;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+/* Subheadings */
+h2 {
+  font-size: 42px;
+  font-weight: 300;
+  color: white;
+  margin-top: 40px;
+}
+
+/* Paragraph text */
+p {
+  font-size: 21px;
+  color: #ccc;
+  margin: 20px;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Footer */
+.footer {
+  text-align: right;
+  padding: 20px;
+}
+
+.footer p {
+  color: gray;
+  font-size: 14px;
+  margin: 0;
+}
